@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio - Mis Gustos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor circular con vista previa -->
+  <div id="custom-cursor" class="custom-cursor">
+    <img id="cursor-img" src="" alt="Vista previa">
+  </div>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="logo">PORTAFOLIO</div>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">¿Quién soy?</a>
+      <a href="#">Gustos</a>
+      <a href="#">Proyectos</a>
+      <a href="#">Habilidades</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <div class="hero-text">
+      <span class="badge">💬 HABLEMOS UN POCO DE MÍ</span>
+      <h1>Un poco de mi vida</h1>
+      <p class="description">
+        Pasa el cursor sobre cada tarjeta para ver un adelanto de las cosas que más me apasionan en mi día a día.
+      </p>
+    </div>
+
+    <div class="main-layout">
+      
+      <!-- Columna Izquierda: Tarjetas con tus gustos -->
+      <section class="grid-container">
+        
+        <div class="card" data-img="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmw1em54amZhZmhxN3J2ZnF4eWFsajE4cmtwcmN2b2x6amhwaW9pbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/FsTtacUJFacqKxaX4m/giphy.webp">
+          <div class="card-header">
+            <span class="icon">🏀</span>
+            <h3>Basket</h3>
+          </div>
+          <p>Pasión por la cancha, triples, jugadas rápidas y trabajo en equipo.</p>
+        </div>
+
+        <div class="card" data-img="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGp4aTM3dTcxd2Z1amE5bWprc21sYnFiMTZ1dHFydXhraWhidDBtMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iZvHvJD2HhqAm2W7KY/giphy.webp">
+          <div class="card-header">
+            <span class="icon">🥊</span>
+            <h3>Boxeo</h3>
+          </div>
+          <p>Disciplina, entrenamiento duro, técnica y mentalidad competitiva en el ring.</p>
+        </div>
+
+        <div class="card" data-img="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHVlMGEzZjVta3hoMmtjMW54eHJjZjBrcGd6MDlkMDZnamJjOXdqNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/901ojwtVHZAze/100.webp">
+          <div class="card-header">
+            <span class="icon">🎮</span>
+            <h3>Videojuegos y Consolas</h3>
+          </div>
+          <p>Partidas competitivas, historias inmersivas y horas de diversión en PC y consola.</p>
+        </div>
+
+        <div class="card" data-img="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbG9qeHk2dXZndDJwMHVsNDZqNjg0b3RuaGF4eHZnOWQ2dTgyOGc2cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/puOdAht7UR5s819JWP/200.webp">
+          <div class="card-header">
+            <span class="icon">🐉</span>
+            <h3>Anime</h3>
+          </div>
+          <p>Peleas épicas, grandes historias y animación que nunca aburre.</p>
+        </div>
+
+        <div class="card" data-img="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQmXVE1QOn9RNh-QZjVkLnkhRO7mG89ICcFiFontsO-A&s">
+          <div class="card-header">
+            <span class="icon">🏎️</span>
+            <h3>Carros Deportivos</h3>
+          </div>
+          <p>Velocidad, diseño aerodinámico y el sonido de motores de alto rendimiento.</p>
+        </div>
+
+        <div class="card" data-img="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTh3Yzlrc2x5dnFtaXo1ZnBuamRrMWhyc21tdG1vcGo1cmxndTFuYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tT9DVakloIxh9SlpQS/giphy.webp">
+          <div class="card-header">
+            <span class="icon">🏍️</span>
+            <h3>Motos Deportivas</h3>
+          </div>
+          <p>Adrenalina en dos ruedas, curvas cerradas y potencia pura en el asfalto.</p>
+        </div>
+
+      </section>
+
+      <!-- Columna Derecha: Video fijo -->
+      <aside class="media-container">
+        <video autoplay loop muted playsinline class="sticky-media">
+          <!-- Cambia "video.mp4" por el nombre real de tu archivo de video -->
+          <source src="c:\Users\ramon\Downloads\WhatsApp Video 2026-11-26 at 19.51.31.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
